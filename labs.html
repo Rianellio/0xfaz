@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Labs, 0xFAZ</title>
+<meta name="description" content="Free beginner security labs from 0xFAZ. Find the flag, submit it and collect points.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/0xfaz-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Oxanium:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="code" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar"><nav class="in" aria-label="Main"><a class="logo" href="index.html"><img src="assets/0xfaz-logo.svg" alt="">0xFAZ</a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<div id="links"><a href="labs.html" aria-current="page">Labs</a><a href="about.html">About</a><a href="index.html#path">Path</a><a href="index.html#meetings">Meetings</a><a href="index.html#rules">Rules</a><a class="btn fill" href="index.html#join">Join the club</a></div></nav></div>
+<main id="main">
+<section class="band page-top" id="lab-top"><div class="in head"><div><h1>Labs</h1><p class="lead">Pick a lab, find the flag, submit it. Start with an easy one if this is your first time.</p></div>
+<div class="score" aria-label="Your progress"><p>Your rank <b id="rank">Pup</b></p><progress id="bar" value="0" max="30" aria-label="Points to the next rank"></progress><p id="next" class="mut"></p>
+<dl><div><dt>Points</dt><dd id="points">0</dd></div><div><dt>Solved</dt><dd id="solved">0</dd></div></dl>
+<p class="mut small">Saved only in this browser. <button id="reset" class="plain" hidden>Erase progress</button></p></div></div></section>
+<section class="band" id="board" aria-label="Lab list"><div class="in">
+<form id="filters"><div class="cats" role="group" aria-label="Category"><button type="button" data-category="" aria-pressed="true">All</button><button type="button" data-category="Linux" aria-pressed="false">Linux</button><button type="button" data-category="Web" aria-pressed="false">Web</button><button type="button" data-category="Cryptography" aria-pressed="false">Cryptography</button><button type="button" data-category="Forensics" aria-pressed="false">Forensics</button><button type="button" data-category="Reverse engineering" aria-pressed="false">Reverse engineering</button></div>
+<div class="picks"><label>Search<input id="search" type="search" autocomplete="off"></label>
+<label>Difficulty<select id="level"><option value="">Any</option><option value="1">Easy</option><option value="2">Medium</option><option value="3">Hard</option></select></label>
+<label>Status<select id="state"><option value="">Any</option><option value="open">Open</option><option value="solved">Solved</option></select></label></div></form>
+<p id="count" class="mut" role="status"></p><ul class="lab-list" id="list"></ul>
+<div id="empty" hidden><p>No labs match these filters.</p><button id="clear">Clear filters</button></div>
+<noscript><p>Turn on JavaScript to see the labs.</p></noscript></div></section>
+</main>
+<dialog id="lab" aria-labelledby="lab-title"><div class="lab-in"><div class="lab-head"><div><h2 id="lab-title"></h2><p id="lab-meta" class="mut"></p></div><button id="close">Close</button></div>
+<p id="lab-story"></p><pre id="lab-material" tabindex="0"></pre><div id="lab-links" class="acts"></div><div id="lab-hints"></div>
+<form id="submit"><label for="flag">Flag</label><div><input id="flag" placeholder="0xfaz{...}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="fill">Submit flag</button></div><p id="result" role="status"></p></form></div></dialog>
+<footer class="band"><div class="in ft"><div><img src="assets/0xfaz-logo.svg" alt=""><p><b>0xFAZ</b>Student InfoSec community, Baku</p></div>
+<nav aria-label="Footer"><a href="labs.html">Labs</a><a href="index.html#path">Path</a><a href="index.html#rules">Rules</a><a href="brand/index.html">Brand kit</a></nav><p>An independent student project.</p></div></footer>
+<script src="menu.js"></script><script src="labs-data.js"></script><script src="labs.js"></script><script src="code.js"></script></body></html>

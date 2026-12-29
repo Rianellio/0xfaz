@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" role="img" aria-label="A Caspian seal in headphones, up from the water, working on a laptop">
+<defs><linearGradient id="gl" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#25e6c8" stop-opacity=".55"/><stop offset="1" stop-color="#25e6c8" stop-opacity="0"/></linearGradient><linearGradient id="lid" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24506a"/><stop offset="1" stop-color="#123247"/></linearGradient></defs>
+<circle cx="300" cy="250" r="232" fill="#0d3247"/><circle cx="300" cy="250" r="232" fill="none" stroke="#25e6c8" stroke-width="3" stroke-dasharray="4 14"/>
+<g fill="none" stroke="#25e6c8" stroke-width="4"><ellipse cx="300" cy="492" rx="286" ry="56" opacity=".25"/><ellipse cx="300" cy="490" rx="236" ry="42" opacity=".55"/></g><ellipse cx="300" cy="488" rx="190" ry="32" fill="#0a4552"/>
+<path d="M152 492C150 372 188 292 300 292S450 372 448 492z" fill="#a9c4da"/><path d="M350 298C430 330 450 410 448 492h-90C392 420 388 350 350 298z" fill="#7d9dbb"/>
+<defs><clipPath id="h1"><path d="M300 84C385 84 432 140 432 208C432 280 375 326 300 326S168 280 168 208C168 140 215 84 300 84z"/></clipPath></defs>
+<path d="M160 200C160 20 440 20 440 200" fill="none" stroke="#f2fbfc" stroke-width="20"/>
+<g clip-path="url(#h1)"><path fill="#a9c4da" d="M160 80h280v260H160z"/><path fill="#7d9dbb" d="M330 80C420 150 410 270 330 330h120V80z"/><path fill="#c9deec" d="M170 190C175 130 215 100 270 95C225 125 195 160 190 215z"/>
+<g fill="#5b7c9e"><ellipse cx="268" cy="118" rx="17" ry="9"/><ellipse cx="318" cy="106" rx="12" ry="7"/><ellipse cx="305" cy="138" rx="9" ry="6"/><ellipse cx="352" cy="134" rx="15" ry="9"/><ellipse cx="394" cy="262" rx="11" ry="8"/></g></g>
+<circle cx="243" cy="205" r="31" fill="#071c2b"/><circle cx="357" cy="205" r="31" fill="#071c2b"/>
+<path d="M226 208h30v13h-30zM340 208h30v13h-30z" fill="#25e6c8"/><circle cx="253" cy="192" r="8" fill="#fff"/><circle cx="367" cy="192" r="8" fill="#fff"/>
+<ellipse cx="267" cy="270" rx="41" ry="33" fill="#eaf4f9"/><ellipse cx="333" cy="270" rx="41" ry="33" fill="#d3e5ef"/>
+<path d="M276 238C286 230 314 230 324 238C326 252 310 262 300 262S274 252 276 238z" fill="#071c2b"/><path d="M300 262v16M300 278C292 292 274 292 268 284M300 278C308 292 326 292 332 284" fill="none" stroke="#071c2b" stroke-width="5" stroke-linecap="round"/>
+<path d="M246 266L176 254M246 278L174 284M354 266L424 254M354 278L426 284" stroke="#f2fbfc" stroke-width="4" stroke-linecap="round"/>
+<rect x="138" y="166" width="42" height="84" rx="18" fill="#25e6c8"/><rect x="420" y="166" width="42" height="84" rx="18" fill="#25e6c8"/><path d="M168 166h-6a18 18 0 0 0-18 18v48a18 18 0 0 0 18 18h6z" fill="#0a8f86" opacity=".45"/>
+<path d="M194 340C220 322 380 322 406 340L414 390H186z" fill="url(#gl)" opacity=".7"/>
+<path d="M182 366h236a14 14 0 0 1 14 12l14 104H154l14-104a14 14 0 0 1 14-12z" fill="url(#lid)" stroke="#3a7189" stroke-width="3"/><path d="M146 480h308v12a10 10 0 0 1-10 10H156a10 10 0 0 1-10-10z" fill="#0a2536"/>
+<text x="300" y="446" text-anchor="middle" font-family="Oxanium,Verdana,sans-serif" font-weight="700" font-size="52" fill="#25e6c8">0x</text>
+<path d="M150 400C124 410 112 448 128 470C146 482 172 470 180 444C182 424 172 402 150 400z" fill="#a9c4da"/><path d="M450 400C476 410 488 448 472 470C454 482 428 470 420 444C418 424 428 402 450 400z" fill="#7d9dbb"/>
+<path d="M136 452l10-24M150 460l8-24M464 452l-10-24M450 460l-8-24" stroke="#5b7c9e" stroke-width="4" stroke-linecap="round"/>
+<path d="M62 506h76M182 526h118M352 530h64M452 508h88" stroke="#25e6c8" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(496 92)"><path d="M0 0v84" stroke="#f2fbfc" stroke-width="7" stroke-linecap="round"/><path d="M4 2h62l-15 21l15 21H4z" fill="#ff5a6a"/></g></svg>

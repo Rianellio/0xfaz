@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Staff door</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/0xfaz-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Oxanium:wght@600;700&display=swap">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="practice"><main>
+<img src="../assets/seal.svg" alt="">
+<h1>Staff door</h1>
+<form id="door"><label for="pass">Password</label><input id="pass" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="fill">Open the door</button></form>
+<p id="answer" role="status"></p>
+<p class="mut">This is a practice page. <a href="../labs.html#front-door">Back to the lab</a></p>
+</main>
+<script>
+const fish = ['kutum', 'sprat', 'goby'];
+const password = [fish[1], fish[2], fish[0]].join('_');
+document.getElementById('door').addEventListener('submit', e => {
+  e.preventDefault();
+  const typed = document.getElementById('pass').value.trim();
+  document.getElementById('answer').textContent = typed === password
+    ? 'The door is open. Your flag: 0xfaz{' + typed + '}'
+    : 'Wrong password. The door stays closed.';
+});
+</script></body></html>

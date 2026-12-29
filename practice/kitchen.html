@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Kitchen</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="icon" href="../assets/0xfaz-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Oxanium:wght@600;700&display=swap">
+<link rel="stylesheet" href="../style.css"></head>
+<body class="practice"><main>
+<img src="../assets/seal.svg" alt="">
+<h1>Kitchen</h1>
+<p id="answer" role="status"></p>
+<p class="mut">This is a practice page. <a href="../labs.html#guest-list">Back to the lab</a></p>
+</main>
+<script>
+if (!localStorage.getItem('cafe-role')) localStorage.setItem('cafe-role', 'guest');
+const role = localStorage.getItem('cafe-role');
+document.getElementById('answer').textContent = role === 'chef'
+  ? 'Welcome back, chef. Your flag: ' + atob('MHhmYXp7bmV2ZXJfdHJ1c3RfdGhlX2Jyb3dzZXJ9')
+  : 'You are signed in as ' + role + '. Only the chef can enter.';
+</script></body></html>
