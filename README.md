@@ -1,30 +1,41 @@
-# Сайт 0xFAZ
+# 0xFAZ
 
-Сайт студенческого InfoSec-клуба. Обычные HTML, CSS и JavaScript, ничего собирать не нужно.
+The website of 0xFAZ, a student cybersecurity club in Baku. It has beginner labs, a six-week learning path and information about the club.
 
-## Посмотреть сайт
-Откройте `index.html` двойным щелчком. Он откроется в браузере.
+Built with plain HTML, CSS and JavaScript. There is no build step and nothing to install.
 
-Или запустите `npm run dev` в папке проекта и откройте http://localhost:3000 (нужны Node.js и Python). Остановить: Ctrl+C.
+## Run it locally
 
-## Что где лежит
-- `index.html` - главная страница
-- `about.html`, `about.js` - страница о клубе: миссия, принципы, структура
-- `labs.html` - список заданий с фильтрами, очками и рангом
-- `style.css` - цвета, шрифты, расположение
-- `script.js` - терминал и программа на шесть недель (главная)
-- `labs-data.js` - сами задания: тексты, подсказки, очки, отпечатки флагов
-- `labs.js` - работа страницы заданий
-- `intro.js` - заставка на главной (около 3 секунд, при первом заходе и при каждой перезагрузке)
-- `code.js` - живой код между блоками на всех страницах
-- `sea.js` - море из символов на главной, `menu.js` - меню на телефоне
-- `practice/` - учебные страницы и файлы для заданий
-- `assets/` - логотипы, тюлень, аватар
-- `brand/index.html` - brand kit: правила логотипа и цвета
-- `CLAUDE.md` - описание проекта для Claude
+Double-click `index.html` to open the site in your browser.
 
-## Что ещё не готово
-- Нет дня встреч (раздел `meetings`) и ссылки на Telegram (раздел `join` в `index.html`)
-- Нет аккаунтов и общей таблицы лидеров: очки хранятся только в браузере посетителя, для общих нужен сервер
-- Сайт не выложен в интернет, домена нет
-- Флаг виден в `script.js`. Для учебной задачи это нормально, для соревнования нельзя
+To use a local server instead, run `npm run dev` in the project folder and open http://localhost:3000. This needs Node.js and Python. Press Ctrl+C to stop it.
+
+## Project structure
+
+| Path | What it does |
+| --- | --- |
+| `index.html` | Home page |
+| `labs.html`, `labs.js` | Lab list with filters, points and ranks |
+| `labs-data.js` | The labs: texts, hints, points and flag hashes |
+| `about.html`, `about.js` | Mission, principles and club structure |
+| `practice/` | Practice pages and files used by the labs |
+| `script.js` | Practice terminal and six-week path on the home page |
+| `intro.js` | Opening animation on the home page |
+| `sea.js` | Sea of hexadecimal codes in the first screen |
+| `code.js` | Living code behind the page blocks |
+| `menu.js` | Menu on small screens |
+| `style.css` | Colours, fonts and layout |
+| `assets/` | Logos, the seal and the avatar |
+| `brand/index.html` | Brand kit: logo rules and colours |
+
+## Not ready yet
+
+- The meeting day and the way to join will be added later.
+- Points are saved only in the visitor's browser. Accounts and a shared scoreboard need a server.
+- The labs are for practice. Their answers can be found in this code, so they are not suitable for a real competition.
+
+## Rules
+
+Use these skills only on systems you have permission to test.
+
+This is an independent student project.
